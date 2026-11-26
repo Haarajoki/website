@@ -9,6 +9,7 @@ theme = 'haarajoki'
   address = 'Haarajoki, Järvenpää'
   email = 'asukasyhdistys@haarajoki.fi'
   shortTitle = 'Haarajoki'
+  facebook = 'https://www.facebook.com/profile.php?id=61581737203933'
 
 [markup]
   [markup.goldmark]

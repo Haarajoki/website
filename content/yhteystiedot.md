@@ -8,6 +8,8 @@ title: Yhteystiedot
 
 **Postilaatikko:** K-marketin yhteydessä
 
+**Facebook:** [Haarajoen asukasyhdistys Facebookissa](https://www.facebook.com/profile.php?id=61581737203933)
+
 ## Hallituksen yhteystiedot
 
 **Puheenjohtaja:** Sanna-Kaisa Sihvola
