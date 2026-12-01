@@ -26,7 +26,7 @@ Kirjoita viestiin jäsenen nimi ja osoite. Maksa jäsenmaksu kerran vuodessa.
 
 **Jäsenet:** Anni Jurmo, Mervi Ohenoja
 
-**Varajäsenet:** Jarno Tikka, Riitta Kuhanen, Ilari Rokkanen, Tuukka Saukko
+**Varajäsenet:** Riitta Kuhanen, Ilari Rokkanen, Tuukka Saukko
 
 ## Muut palvelut
 
